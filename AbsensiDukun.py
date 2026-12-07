@@ -69,8 +69,8 @@ GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyh-Q0PsHlJ_owdTytw
 GOOGLE_SCRIPT_TOKEN = "Icux191184"
 
 # Koordinat Kantor Terbaru
-KANTOR_LATITUDE = -6.983120          
-KANTOR_LONGITUDE = 112.489525
+KANTOR_LATITUDE = -7.2591552     
+KANTOR_LONGITUDE = 112.6961825
 RADIUS_MAKSIMAL_METER = 150
 
 # Batas Jam Masuk Tepat Waktu (Jam 08:00:00)
