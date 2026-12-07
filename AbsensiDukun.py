@@ -378,7 +378,7 @@ def to_excel(df):
 # ====================================================
 # 5. HEADER & TAMPILAN UTAMA (UI MODERN)
 # ====================================================
-st.markdown("<h1 style='text-align: center; margin-bottom: 5px;'>Absensi Karyawan Gresik Kota</h1>", unsafe_allow_html=True)
+st.markdown("<h1 style='text-align: center; margin-bottom: 5px;'>Absensi Karyawan Dukun</h1>", unsafe_allow_html=True)
 st.markdown("<p style='text-align: center; color: #64748b; margin-bottom: 30px;'>Sistem Verifikasi Kehadiran Berbasis Geofencing & QR Code Terpadu</p>", unsafe_allow_html=True)
 
 # Tampilkan Notifikasi Sukses/Gagal dari Session State setelah rerun
