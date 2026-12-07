@@ -63,7 +63,7 @@ st.markdown("""
 KODE_QR_SAH = "KANTOR_UTAMA_SECRET_KEY_2026"
 
 # TEMPEL URL WEB APP GOOGLE APPS SCRIPT ANDA DI SINI:
-GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyh-Q0PsHlJ_owdTytwoG6fHWTh_y_fj-2w_w1J5DkRU-cKw0xUPv0d0QPgYipEPQOfeQ/exec"
+GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzgTqqTCRJujeTyohQv8rEnbh3wWSsQdkphmbKQR2sMxO0PAX_ykhdNAvhHmJEUzXzatA/exec"
 
 # Samakan dengan SECRET_TOKEN di Google Apps Script (biarkan kosong jika tidak dipakai)
 GOOGLE_SCRIPT_TOKEN = "Icux191184"
